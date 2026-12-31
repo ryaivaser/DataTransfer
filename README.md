@@ -1,41 +1,51 @@
-# Трансфер данных
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg"><img src="art/header-light.svg" alt="Wilfrid Transfer. Файлы напрямую между компьютерами и телефонами" width="100%"></picture></h1>
 
-Передача файлов между компьютерами напрямую: по локальной сети, Bluetooth или через интернет. Без облака, аккаунтов и общих папок.
+Выберите файлы, укажите получателя, нажмите «Отправить». Файлы идут прямо с устройства на устройство, без облака, аккаунтов и общих папок.
 
-[![Скачать](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-DataTransferSetup.exe-18181b?style=flat-square&logo=windows&logoColor=white)](https://github.com/ryaivaser/DataTransfer/releases/latest)
-[![Версия](https://img.shields.io/github/v/release/ryaivaser/DataTransfer?style=flat-square&color=18181b&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F)](https://github.com/ryaivaser/DataTransfer/releases)
-![Windows 10 и 11](https://img.shields.io/badge/Windows-10%20%7C%2011-18181b?style=flat-square)
+<a href="https://github.com/ryaivaser/DataTransfer/releases/latest/download/DataTransferSetup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="art/download-dark.svg"><img src="art/download-light.svg" alt="Скачать для Windows" width="340"></picture></a>
 
-## Возможности
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/facts-dark.svg"><img src="art/facts-light.svg" alt="Компьютер: Windows 10, 11, iPhone: Через Safari, Способы: Сеть, интернет, Bluetooth, Языки: Русский, English" width="100%"></picture>
 
-- Локальная сеть, Bluetooth и интернет.
-- Файлы идут с ПК на ПК в защищённом канале. Сервер только знакомит устройства и ничего не хранит.
-- Устройства находятся поиском, добавляются по IP или по ссылке. Второй ПК подтверждает знакомство.
-- Каждую входящую передачу можно принять или отклонить.
-- История передач: файлы, папка, график скорости.
-- Тысячи файлов за раз.
-- iPhone через ПК: QR-код, без установки на телефон.
-- Проверка скорости интернета.
-- Русский, английский и китайский.
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="art/what-dark.svg"><img src="art/what-light.svg" alt="Что умеет" width="100%"></picture></h2>
 
-## Установка
+**Напрямую и зашифрованно.** Файлы видит только получатель. Наш сервер лишь помогает устройствам найти друг друга.
 
-1. Скачайте `DataTransferSetup.exe` в [релизах](https://github.com/ryaivaser/DataTransfer/releases/latest).
-2. Запустите и выберите язык. Права администратора не нужны, Windows один раз спросит про брандмауэр.
-3. Если Windows покажет «Windows защитила ваш компьютер», нажмите «Подробнее», затем «Выполнить в любом случае». Установщик пока без цифровой подписи.
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
-Программа нужна на обоих компьютерах. Нужна Windows 10 или 11, 64-бит. Обновления приходят в самой программе: Настройки, Обновления. Удаление: Параметры, Приложения, «Трансфер данных».
+**Папки целиком.** Сколько угодно файлов, сразу нескольким получателям.
 
-## Изменения
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
-[CHANGELOG.md](CHANGELOG.md)
+**Только с вашего согласия.** Каждую входящую передачу можно принять или отклонить.
 
-## Компоненты
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
-Avalonia (MIT), CommunityToolkit.Mvvm (MIT), InTheHand.Net.Bluetooth (MIT), QRCoder (MIT), Svg.Skia (MIT), шрифт Fira Sans (OFL 1.1).
+**История.** Что передали, когда и с какой скоростью.
 
----
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="art/install-dark.svg"><img src="art/install-light.svg" alt="Как установить" width="100%"></picture></h2>
 
-**English.** Data Transfer moves files directly between two Windows PCs over the local network, Bluetooth or the Internet. No cloud, no account. Install it on both PCs: download `DataTransferSetup.exe` from [Releases](https://github.com/ryaivaser/DataTransfer/releases/latest). Windows 10 or 11, 64-bit. Russian, English and Chinese.
+1. Скачайте **DataTransferSetup.exe** по кнопке выше.
+2. Запустите. Если Windows покажет «Windows защитила ваш компьютер», нажмите «Подробнее», потом «Выполнить в любом случае»: у установщика пока нет цифровой подписи.
+3. Выберите язык и папку. Права администратора не нужны.
+4. Windows один раз спросит про доступ к сети. Разрешите, иначе устройства не увидят друг друга.
+5. Поставьте программу на второе устройство и отправьте туда свою ссылку: «Устройства», «Моя ссылка».
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="art/after-dark.svg"><img src="art/after-light.svg" alt="Потом" width="100%"></picture></h2>
+
+**Обновления.** Программа сама скажет о новой версии. Настройки, получатели и история сохранятся.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
+
+**Удаление.** «Параметры», «Приложения», «Wilfrid Transfer». Принятые файлы останутся.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
+
+**iPhone.** Ставить ничего не нужно: наведите камеру на код в программе на компьютере.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
+
+[Что изменилось в версиях](CHANGELOG.md) и [все выпуски](https://github.com/ryaivaser/DataTransfer/releases)
+
+<sub>Компоненты: Avalonia (MIT), CommunityToolkit.Mvvm (MIT), InTheHand.Net.Bluetooth (MIT), QRCoder (MIT), Svg.Skia (MIT), шрифты с лицензией SIL OFL 1.1.</sub>
 
 © ryaivaser
