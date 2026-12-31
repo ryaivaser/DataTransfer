@@ -40,7 +40,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
-**iPhone.** Ставить ничего не нужно: наведите камеру на код в программе на компьютере.
+**Телефон.** Ставить ничего не нужно: на компьютере откройте «Устройства», «По ссылке», «Показать код» и наведите камеру. Откроется [transfer.wilfrid.ru](https://transfer.wilfrid.ru), она работает из любой сети, пока компьютер включён.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
