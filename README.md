@@ -8,7 +8,7 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="art/what-dark.svg"><img src="art/what-light.svg" alt="Что умеет" width="100%"></picture></h2>
 
-**Напрямую и зашифрованно.** Файлы видит только получатель. Наш сервер лишь помогает устройствам найти друг друга.
+**Напрямую и зашифрованно.** Файлы видит только получатель. Наш сервер помогает устройствам найти друг друга. Чтобы находить ошибки, он записывает номер профиля, версию, время и объём передачи, но не имена и не названия файлов. Это отключается в настройках.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
