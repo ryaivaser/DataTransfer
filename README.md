@@ -44,6 +44,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
 
+**Android, пробная версия.** Скачайте [DataTransfer.apk](https://github.com/ryaivaser/DataTransfer/releases/latest/download/DataTransfer.apk), откройте на телефоне и разрешите установку. Нужен Android 10 или новее. Если что-то не работает, напишите через «Справку», «Сообщить о проблеме».
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/line-dark.svg"><img src="art/line-light.svg" alt="" width="100%"></picture>
+
 [Что изменилось в версиях](CHANGELOG.md) и [все выпуски](https://github.com/ryaivaser/DataTransfer/releases)
 
 <sub>Компоненты: Avalonia (MIT), CommunityToolkit.Mvvm (MIT), InTheHand.Net.Bluetooth (MIT), QRCoder (MIT), Svg.Skia (MIT), шрифты с лицензией SIL OFL 1.1.</sub>
